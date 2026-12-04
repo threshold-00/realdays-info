@@ -95,7 +95,7 @@
         <!-- CONFLICT B1: payment is sent to the business's Stripe account at 6am the day after, and reaches the bank 1 to 2 business days later. Suggested: "You take care of the customer once they turn up. The day after, your payment is sent to your Stripe account, and it reaches your bank 1 to 2 business days later. Simple." -->
         <div class="ap__goal">
           <p><strong>Our end goal for you:</strong></p>
-          <p>You take care of the customer once they turn up then see the payment land in your account the next day. Simple.</p>
+          <p>Customers find you on RealDays and book on your own website. Quiet class? Post a last-minute spot and see the payment land the day after. Simple.</p>
         </div>
       </div>
     </div>
@@ -123,34 +123,30 @@
       </div>
       <ol class="jr__frames">
         <li>
-          <div class="mock phone" role="img" aria-label="Phone screen: the Example Woodshop page with a date picker.">
+          <div class="mock phone" role="img" aria-label="Phone screen: the Example Woodshop page on RealDays, with a button to book on their website.">
             <div aria-hidden="true">
               <p class="m-top label">RealDays</p>
               <img class="m-photo" src="assets/woodshop-keepsake-box.jpg" alt="" width="900" height="603" loading="lazy" decoding="async" />
               <p class="m-title">Make a dovetailed keepsake box</p>
-              <div class="m-days"><span>Sat<b>31 Oct</b></span><span class="on">Sat<b>7 Nov</b></span><span>Sat<b>14 Nov</b></span></div>
-              <span class="m-btn">Request to book</span>
+              <span class="m-btn">Book on their website</span>
             </div>
           </div>
-          <p class="jr__cap label"><span class="jr__n">1</span>Your RealDays page and a booking request</p>
+          <p class="jr__cap label"><span class="jr__n">1</span>They find you on RealDays</p>
         </li>
         <li>
-          <!-- CONFLICT B3: alt text says Saturday 10am, the mock says Sat 14 to Sun 15 Nov, 9am. -->
-          <div class="mock email" role="img" aria-label="Email to the business: a booking request for Saturday 10am with Accept and Decline buttons.">
+          <div class="mock email" role="img" aria-label="The business's own booking system: a new booking for the keepsake box class, from the business's website, sent by RealDays.">
             <div aria-hidden="true">
-              <p class="m-top label">New booking request</p>
+              <p class="m-top label">Your booking system</p>
               <div class="em__hd">
-                <p><i class="label">From</i>RealDays</p>
-                <p><i class="label">To</i>Sam Taylor</p>
-                <p><i class="label">Subject</i><b>New booking request</b></p>
+                <p><i class="label">Source</i>Your website</p>
+                <p><i class="label">Sent by</i>RealDays</p>
+                <p><i class="label">Status</i><b>Booked and paid</b></p>
               </div>
-              <p class="jr__ask">Sam would like to book:<br />Make a dovetailed keepsake box.</p>
-              <!-- CONFLICT B3: there is no deposit-and-balance flow, the phone number is Ro's real mobile, and $ should be A$. Suggested: "1 person, A$480. Card held, charged when you accept" and "Phone: 0400 000 000". -->
-              <p class="jr__det"><b>When:</b> Sat 14 to Sun 15 Nov 2026, 9am<br />1 person, Deposit $240, balance $240 due later<br />Reference: RD-L84ELZ<br />Phone: 0466567953</p>
-              <div class="m-actions"><span class="m-btn">Accept</span><span class="m-btn m-btn--2">Decline</span></div>
+              <p class="jr__ask">New booking:<br />Make a dovetailed keepsake box.</p>
+              <p class="jr__det">1 person, A$480<br />Booked on your own website, the way you take bookings now. Nothing to pay RealDays.</p>
             </div>
           </div>
-          <p class="jr__cap label"><span class="jr__n">2</span>You accept by email</p>
+          <p class="jr__cap label"><span class="jr__n">2</span>They book on your own website</p>
         </li>
         <li>
           <div class="mock meme" role="img" aria-label="Meme: a man in a suit grinning with two thumbs up.">
@@ -160,13 +156,13 @@
         </li>
         <li>
           <!-- The business end (Figma note 6:4242; Ro, 3 Dec 2026: free while we grow): A$480 less only Stripe's card fee (1.7% + A$0.30 on an Australian card), sent the day after the last session. -->
-          <div class="mock payout" role="img" aria-label="The business's Stripe payout: A$471.54 for booking RD-L84ELZ, sent Monday 16 November, usually reaching the bank within a few business days.">
+          <div class="mock payout" role="img" aria-label="The business's Stripe payout for a last-minute spot: A$471.54 for booking RD-L84ELZ, sent Monday 16 November, usually reaching the bank within a few business days.">
             <div aria-hidden="true">
               <p class="m-top label">Example Woodshop · Payouts</p>
               <p class="payout__amt">A$471.54</p>
               <p class="m-sub label">Sent Mon 16 Nov, 6am</p>
               <dl class="payout__rows">
-                <div><dt>Booking RD-L84ELZ</dt><dd>A$480.00</dd></div>
+                <div><dt>Last-minute spot RD-L84ELZ</dt><dd>A$480.00</dd></div>
                 <div><dt>Stripe card fee</dt><dd>−A$8.46</dd></div>
                 <div class="payout__total"><dt>Paid to you</dt><dd>A$471.54</dd></div>
               </dl>
@@ -174,11 +170,11 @@
               <p class="payout__by label">Powered by <img src="assets/stripe-wordmark.svg" alt="" width="48" height="20" /></p>
             </div>
           </div>
-          <p class="jr__cap jr__cap--narrow label"><span class="jr__n">4</span>Sent to you the day after</p>
+          <p class="jr__cap jr__cap--narrow label"><span class="jr__n">4</span>Last-minute spots: paid the day after</p>
         </li>
       </ol>
     </div>
-    <p class="lede jr-edge"><strong>Edge cases:</strong> We know different businesses have different approaches to booking, see here for the <a href="#payments">full detail</a> and how we solve for edge cases and payment handling.</p>
+    <p class="lede jr-edge"><strong>Last-minute spots</strong> are the one thing booked and paid on RealDays: a quiet class&rsquo;s spare places at a price you set. See the <a href="#payments">payment guide</a> for how they work.</p>
   </div>
 </section>
 
@@ -188,7 +184,7 @@
     <p class="eyebrow">What it costs</p>
     <!-- Pricing (Ro, 3 Dec 2026): free for now while we grow, a month's notice before any change, and we intend to stay cheaper than the other experience marketplaces. No percentage and no date. -->
     <h2 id="pricing-h">Free while we grow.</h2>
-    <p class="lede">RealDays costs you nothing for now, while we grow. The only cost is Stripe’s card fee on bookings made through RealDays, about 1.7% plus 30 cents for Australian cards, and there’s nothing on bookings you take yourself. If our pricing ever changes, you’ll hear from us at least a month before, and we intend to always cost less than the other experience marketplaces. You can leave any time.</p>
+    <p class="lede">RealDays costs you nothing for now, while we grow. Your listing sends people to book on your own website, so there’s nothing on those bookings. Last-minute spots booked on RealDays carry only Stripe’s card fee, about 1.7% plus 30 cents for Australian cards. If our pricing ever changes, you’ll hear from us at least a month before, and we intend to always cost less than the other experience marketplaces. You can leave any time.</p>
     <div class="table-wrap">
       <table class="compare">
         <caption class="sr-only">RealDays compared with Airbnb Experiences, GetYourGuide and Viator</caption>
@@ -243,7 +239,7 @@
           <div class="mock chat" role="img" aria-label="Chat: a question about woodworking in Victoria and an answer naming Example Woodshop.">
             <div aria-hidden="true">
               <p class="chat__q">Where can I try woodworking in Victoria?</p>
-              <p class="chat__a">Example Woodshop runs a two-day class making a dovetailed keepsake box, A$480 per person. You can send a booking request on RealDays.</p>
+              <p class="chat__a">Example Woodshop runs a two-day class making a dovetailed keepsake box, A$480 per person. You can book it on Example Woodshop’s own website.</p>
               <div class="chat__marks">
                 <img src="assets/ai-openai.svg" alt="" width="16.65" height="16.5" />
                 <img src="assets/ai-meta.svg" alt="" width="20.0895" height="13.3436" />
@@ -267,7 +263,7 @@
                 <img src="assets/icon-comment.svg" alt="" width="18" height="18" />
                 <img src="assets/icon-share.svg" alt="" width="18" height="18" />
               </div>
-              <p class="m-cap">Example Woodshop Dovetails cut by hand, two days at the bench. Book the keepsake box class on RealDays.</p>
+              <p class="m-cap">Example Woodshop Dovetails cut by hand, two days at the bench. Find the keepsake box class on RealDays.</p>
             </div>
           </div>
           <div class="mock email" role="img" aria-label="Email from RealDays to a customer who asked to hear about new experiences, subject: Want more? This one's close to you, with one photo and a See the experience button.">
@@ -334,22 +330,19 @@
     <div class="pg">
       <div class="pg__intro">
         <p class="eyebrow">Your PAYMENTS</p>
-        <h2 id="payments-h">Payment guide</h2>
+        <h2 id="payments-h">Payment guide for last-minute spots</h2>
         <!-- CONFLICT B13: incomplete. Suggested addition: "A course over a few days pays the day after its last day, and a multi-week course the day after its first class. It usually reaches your bank 1 to 2 business days later. Customers can book up to 80 days ahead." -->
-        <p class="lede">Payments run on Stripe, the same system behind Uber and Shopify, so your details and your customers’ details are kept secure. RealDays never sees card or account numbers. You open a Stripe account through RealDays in about ten minutes with your ABN, bank details and ID. From then on, every accepted booking is held safely, sent to you the day after the experience, and usually in your bank within a few business days.</p>
+        <p class="lede">This is for last-minute spots, the one thing booked and paid on RealDays. Bookings on your own website are paid to you directly, as they are now. Spot payments run on Stripe, the same system behind Uber and Shopify, so your details and your customers’ details are kept secure. RealDays never sees card or account numbers. You don’t need Stripe to be listed: when your first spot booking arrives, you open a Stripe account through RealDays in about ten minutes with your ABN, bank details and ID. From then on, every spot booking is held safely, sent to you the day after the experience, and usually in your bank within a few business days.</p>
       </div>
       <!-- Stripe's payment screen, screenshot Ro supplied 27 Oct 2026 (292 x 469), shown small so it stays sharp. -->
       <img class="pg__ph" src="assets/payment-checkout.png" alt="Stripe's payment screen: Apple Pay, Link, a saved card and other ways to pay, then a Pay button." width="292" height="469" loading="lazy" decoding="async" />
       <div class="pg__blocks">
-        <!-- Deposits and Rescheduling drafted by Claude from the booking service rules (BUSINESS-LAYER.md decisions 13 and 17; rescheduling isn't built yet), for Ro to check. -->
-        <div><h3>Deposits.</h3><p>You choose whether to take a deposit. If you do, the customer pays it when you accept the booking, and pays the balance from a link we email them a few days before. Anyone booking within 48 hours of the start pays in full. Both payments are sent to you the day after the experience.</p></div>
-        <div><h3>Rescheduling.</h3><p>If a customer asks to move and you agree, the booking and everything they’ve paid moves to the new session, and your payout follows the new date. While this is being built into the site, get in touch and we’ll move it for you.</p></div>
-        <!-- CONFLICT B14: RealDays doesn't set a 48-hour rule. Suggested: "Your own cancellation policy applies, as the customer saw it when they booked. They see the refund amount before they confirm." (and delete the multi-day sentence) -->
-        <!-- CONFLICT B15: if the business cancels, the customer gets a full refund or an agreed new time. Suggested: "If you cancel, including for weather or illness, the customer gets a full refund or a new time you both agree on." -->
-        <div><h3>Cancellations.</h3><p>Your own cancellation policy applies when a customer cancels. They cancel from a link in their booking email, see what they’ll get back before they confirm, and the refund happens automatically. If you or the weather cause a cancel, the customer gets a full refund.</p></div>
-        <!-- CONFLICT B16: no one-business-day promise, and a refund after a payout can come back out of what the business was paid. Suggested: "If a booking is refunded, the amount is taken from your payout. If your payout was already sent, it is taken back from your Stripe account or your next payouts. RealDays never adds a fee of its own to a refund." -->
-        <div><h3>Refunds.</h3><p>RealDays issues every refund within 5 business days, under your policy. Because the money is held until after the experience, a refund never has to come back out of your bank.</p></div>
-        <div><h3>Disputes.</h3><p>If a customer's bank ever queries a charge, RealDays pays the dispute fee and handles the paperwork. If the bank sides with the customer, the disputed amount isn't paid to you. Because every booking is one you accepted, "I didn't authorise this" disputes almost never happen.</p></div>
+        <!-- Rewritten for last-minute spots (Ro, 4 Dec 2026: directory for listings, spots booked on RealDays, Stripe only when a booking comes through). -->
+        <div><h3>Before Stripe.</h3><p>If a spot is booked before you’ve set up Stripe, the customer’s card is saved, not charged, and we email you a time to set up payouts by. Once Stripe can pay you, the card is charged and the booking is confirmed. If not, the booking lapses and the customer isn’t charged.</p></div>
+        <div><h3>Prices.</h3><p>You set the last-minute price, and it can be your normal price. You can add up to two lower prices that start closer to the class. Customers see, for example, $130 per person, usually $170.</p></div>
+        <div><h3>Cancellations.</h3><p>Spots are final, so a customer who cancels gets no refund, and they see that before they pay. If you cancel, for any reason, the customer gets a full refund.</p></div>
+        <div><h3>Refunds.</h3><p>RealDays issues every refund within 5 business days. Because the money is held until after the experience, a refund never has to come back out of your bank.</p></div>
+        <div><h3>Disputes.</h3><p>If a customer's bank ever queries a charge, RealDays pays the dispute fee and handles the paperwork. If the bank sides with the customer, the disputed amount isn't paid to you. Because customers book places you chose to release, "I didn't authorise this" disputes almost never happen.</p></div>
       </div>
     </div>
   </div>
@@ -362,7 +355,7 @@
     <h2 id="ask-h">Ten minutes a week. That’s it.</h2>
     <p class="lede">RealDays only works if customers can trust a yes. In return for the bookings, we ask five things:</p>
     <ol class="ask">
-      <li><p><strong>Answer every request within 24 hours.</strong> A quick no is better than a slow yes.</p></li>
+      <li><p><strong>Only release spots you can take.</strong> Spot bookings are confirmed straight away, so a place on RealDays has to be a real one.</p></li>
       <li><p><strong>Tell us what you want to promote.</strong> An offer, a new experience, a season you’d like filled. That’s what we push.</p></li>
       <li><p><strong>Tell us how you take bookings today.</strong> Your system, your calendar, your rules, so we fit around it rather than over it.</p></li>
       <li><p><strong>Tell us the moment anything changes.</strong> A cancelled day, a moved date, a new price. One message is enough.</p></li>
